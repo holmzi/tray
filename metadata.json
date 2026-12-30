@@ -1,0 +1,8 @@
+{
+    "uuid": "tray@holmzi",
+    "name": "Tray",
+    "description": "Group tray icons and background apps under one button in the top bar",
+    "settings-schema": "org.gnome.shell.extensions.tray",
+    "gettext-domain": "tray",
+    "shell-version": ["51"]
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+    <schema id="org.gnome.shell.extensions.tray" path="/org/gnome/shell/extensions/tray/">
+        <key name="close-on-leave" type="b">
+            <default>false</default>
+            <summary>Close the tray when the pointer leaves it</summary>
+        </key>
+        <key name="close-after-activation" type="b">
+            <default>true</default>
+            <summary>Close the tray after activating an icon</summary>
+        </key>
+        <key name="remember-order" type="b">
+            <default>true</default>
+            <summary>Remember the order of tray icons</summary>
+        </key>
+        <key name="show-attention" type="b">
+            <default>true</default>
+            <summary>Indicate when an app needs attention</summary>
+        </key>
+
+        <key name="left-click" type="s">
+            <choices>
+                <choice value="activate"/>
+                <choice value="secondary"/>
+                <choice value="menu"/>
+                <choice value="none"/>
+            </choices>
+            <default>"activate"</default>
+            <summary>Action for a left click on a tray icon</summary>
+        </key>
+        <key name="middle-click" type="s">
+            <choices>
+                <choice value="activate"/>
+                <choice value="secondary"/>
+                <choice value="menu"/>
+                <choice value="none"/>
+            </choices>
+            <default>"secondary"</default>
+            <summary>Action for a middle click on a tray icon</summary>
+        </key>
+        <key name="right-click" type="s">
+            <choices>
+                <choice value="activate"/>
+                <choice value="secondary"/>
+                <choice value="menu"/>
+                <choice value="none"/>
+            </choices>
+            <default>"menu"</default>
+            <summary>Action for a right click on a tray icon</summary>
+        </key>
+        <key name="scrolling" type="s">
+            <choices>
+                <choice value="forward"/>
+                <choice value="reverse"/>
+                <choice value="none"/>
+            </choices>
+            <default>"forward"</default>
+            <summary>How to pass scrolling over a tray icon to the app</summary>
+        </key>
+
+        <key name="panel-position" type="s">
+            <choices>
+                <choice value="right"/>
+                <choice value="center"/>
+                <choice value="left"/>
+            </choices>
+            <default>"right"</default>
+            <summary>Position of the tray button in the top panel</summary>
+        </key>
+        <key name="icons-per-row" type="i">
+            <range min="1" max="12"/>
+            <default>6</default>
+            <summary>Number of tray icons per row</summary>
+        </key>
+        <key name="tooltips" type="b">
+            <default>true</default>
+            <summary>Show tooltips for tray icons</summary>
+        </key>
+
+        <key name="icon-order" type="as">
+            <default>[]</default>
+            <summary>Saved order of tray icon identifiers</summary>
+        </key>
+    </schema>
+</schemalist>

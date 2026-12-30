@@ -1,0 +1,56 @@
+#panel .panel-button.tray-button .system-status-icon {
+    padding: 0 2px;
+    margin: 0;
+}
+
+#panel .tray-attention {
+    margin-top: 4px;
+    background-color: -st-accent-color;
+}
+
+.popup-menu.tray-popup {
+    min-width: 0;
+}
+
+.tray-popup .popup-menu-content {
+    transition-duration: 0ms;
+}
+
+.tray-popup .popup-menu-content.tray-pill {
+    border-radius: 23px;
+}
+
+.tray-grid, .tray-row {
+    spacing: 4px;
+}
+
+.tray-popup .tray-icon.icon-button {
+    min-width: 16px;
+    min-height: 16px;
+    padding: 8px;
+    background-color: transparent;
+}
+
+.tray-popup .tray-icon StIcon, .tray-menu .popup-menu-icon {
+    -st-icon-style: regular;
+}
+
+.tray-popup .tray-icon.icon-button:hover {
+    background-color: rgba(128, 128, 128, 0.25);
+}
+
+.tray-popup .tray-dragging .tray-icon.icon-button:hover {
+    background-color: transparent;
+}
+
+.tray-popup .tray-icon:attention {
+    box-shadow: inset 0 0 0 2px -st-accent-color;
+}
+
+.tray-menu {
+    min-width: 15em;
+}
+
+.tray-menu .popup-menu-item StLabel, .tray-tooltip {
+    max-width: 26em;
+}
